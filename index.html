@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>Pop-Up de Informação</title>
+    <link rel="shortcut icon" href="img/icone.png" type="image/x-icon">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pop-Up de Informação">
+    <meta name="keywords" content="Website, Pop-up, Informação, Nasa, HTML">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="author" content="Aleksandra Santos Berto">
+    <style>
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container" id="blur">
+        <div class="content">
+            <h2>Você conhece<br> Katherine Johnson?</h2>
+            <img src="img/Katherine.jpg" alt="Imagem de Katherine Johnson, matemática americana">
+            <a href="#" onclick="toggle()">Clique e Saiba</a>
+        </div>
+    </div>
+
+    <div id="popup">
+        <h2>Rumo a Lua</h2>
+        <p>Katherine Johnson foi uma matemática brilhante da NASA. Ela calculo manualmente as trajetórias dos foguetes e da missão Apollo 11, que levou o homem à Lua em 1969. Até o astronauta John Glenn pediu que ela confirmasse os cálculos do computador antes de voar. Apesar de seu papel essencial, trabalhou por anos em meio à segregação racial e só foi reconhecida décadas depois.</p>
+        <a href="#" onclick="toggle()">Fechar</a>
+    </div>
+
+    <script type="text/javascript"> /* ? */
+        function toggle() {
+            var blur = document.getElementById('blur');
+            blur.classList.toggle('active');
+            var popup = document.getElementById('popup');
+            popup.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
