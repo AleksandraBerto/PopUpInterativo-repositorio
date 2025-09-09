@@ -8,7 +8,7 @@ A interatividade e os efeitos visuais foram o principal foco do projeto, que ser
 * **Propriedades de CSS avançadas**: Como `filter: blur()` e `pointer-events` para aprimorar a experiência do usuário.
 
 ## 🚀 Acesse o Site
-
+https://aleksandraberto.github.io/PopUpInterativo-repositorio/
 
 
 ## 📂 Estrutura do projeto
